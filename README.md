@@ -547,7 +547,7 @@ MIT License - See LICENSE file
 
 ## Author
 
-Jan Ščotka <ingscotka@gmail.com>
+Jan Ščotka <scottyh@post.cz>
 
 ## Support
 
