@@ -1,0 +1,5 @@
+# Python dependencies for postsignum-cert-renewal
+click>=8.0.0
+PyYAML>=6.0
+cryptography>=41.0.0
+

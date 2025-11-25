@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "postsignum-cert-renewal"
+version = "1.0.0"
+description = "Tool to create and merge PostSignum certificates via email"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Jan Ščotka", email = "ingscotka@gmail.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Security :: Cryptography",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "click>=8.0.0",
+    "PyYAML>=6.0",
+    "cryptography>=41.0.0",
+]
+
+[project.scripts]
+postsignum-cert-renewal = "postsignum_cert_renewal.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/postsignum-cert-renewal"
+

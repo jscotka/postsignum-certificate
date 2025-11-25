@@ -1,0 +1,42 @@
+# PostSignum Certificate Renewal Configuration - EXAMPLE TEMPLATE
+# IMPORTANT: Copy this file to config.yaml and customize with your personal information
+#   cp config.yaml.example config.yaml
+# DO NOT commit your personal config.yaml to version control!
+
+# Personal Information
+serial_number: "12345678"  # Your certificate serial number from PostSignum
+name: "John Doe"           # Your full name (first and last)
+title: ""                  # Optional title/prefix (e.g., "Ing.", "Dr.", or leave empty)
+email: "john.doe@example.com"
+phone: "123456789"
+ic: "12345678"             # Your IČ (company/personal identification number)
+revocation_pass: "YourRevocationPassword"  # Strong password for certificate revocation
+
+# Email Configuration
+recipient: "podatelna.postsignum@cpost.cz"  # PostSignum email (usually don't change this)
+
+# SMTP Configuration (for sending emails)
+# Native Python SMTP - no msmtp needed!
+smtp:
+  host: "smtp.gmail.com"       # Your SMTP server (Gmail, Outlook, etc.)
+  port: 587                    # SMTP port (587 for TLS, 465 for SSL)
+  use_tls: true                # Use TLS encryption
+  username: "your-email@gmail.com"  # Your SMTP username (usually your email)
+  password: "your-app-password"     # Your SMTP password or app-specific password
+  # For Gmail: Generate app password at https://myaccount.google.com/apppasswords
+  # For Outlook: smtp.office365.com, port 587
+  # For Yahoo: smtp.mail.yahoo.com, port 587
+
+# Certificate Parameters
+cypher: "rsa:2048"  # Encryption type: "rsa:2048" or "rsa:4096" for stronger encryption
+key_size: 2048      # RSA key size in bits (2048 or 4096)
+
+# File naming (optional - defaults are usually fine)
+# filenames:
+#   request: "request.req"
+#   private_key: "privatekey.key"
+#   public_cert: "certifikat.pem"
+#   joined: "certifikat.p12"
+#   mime_message: "message.mime"
+#   smime_message: "message.smime"
+
